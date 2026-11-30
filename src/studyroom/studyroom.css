@@ -1,0 +1,8 @@
+/* Tailwind가 지운 입력창, 버튼 테두리 다시 지정 */
+.study-room input,
+.study-room button {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 4px 10px;
+  margin-right: 4px;
+}
